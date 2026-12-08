@@ -1,6 +1,6 @@
 # Does adding pitch-class information change music clusters?
 
-## What data I collected?
+## What data I used?
 
 I used Fang Zhou’s *Geographical Origin of Music* dataset from UCI. Each of its 1,059 rows represents one recording from a personal collection spanning 33 countries or areas and focused on traditional, ethnic, and world music. The paired tables contain 68 timbre features and 116 expanded audio features. The audit recovered all 68 shared columns exactly in the original recording order. The 48 remaining expanded features are described by UCI as chromatic. I excluded the two geographic columns from both fits. [Dataset DOI](https://doi.org/10.24432/C5VK5D) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
