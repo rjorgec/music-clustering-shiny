@@ -109,7 +109,7 @@ ui <- fluidPage(
       tabPanel("Data and methods",
         div(class = "panel-section methods",
           h2("Question and collection"),
-          p("To a musician's ears, a note is distinguished not only by pitch, but also by it's timbre. Timbre is a measure of both the overtones above the fundamental note, as well as other impulse measurements, such as a pluck versus a strum. Timbre is the quality that differentiates, for example, a flute and a violin playing the same note. Pitch class groups notes an octave apart, such as all Cs."),
+          p("I play guitar and sing in choirs, so I pay attention to tone color as well as pitch. On guitar, I can play the same note twice and change its sound just by picking it differently. That’s a change in timbre. Pitch class describes a different aspect of the sound: a low C and a high C both belong to the pitch class C. I wanted to see whether recordings grouped by timbre would still group together once the analysis included pitch-class information."),
           p("Each row represents one recording. Fang Zhou’s UCI Geographical Origin of Music dataset contains 1,059 recordings from a personal collection spanning 33 countries or areas. Its traditional, ethnic, and world music selection limits how broadly these results can be applied, as much of the data has nonstandard instrumentation."),
           p("Zhou, F. (2014). Geographical Origin of Music. UCI Machine Learning Repository.",
             tags$a(href = "https://doi.org/10.24432/C5VK5D", "Dataset citation"),
